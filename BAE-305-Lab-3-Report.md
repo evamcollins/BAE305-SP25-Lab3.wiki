@@ -1,8 +1,8 @@
 # Lab 3 – For Good Measure: Basic Circuits
 
 **Course:** BAE 305  
-**Group Members:** [Your Names Here]  
-**Date:** [Insert Date]
+**Group Members:** Bailey DiOrio, Logen Dykes, Eva Collins
+**Date:** February 16th, 2026
 
 ---
 
