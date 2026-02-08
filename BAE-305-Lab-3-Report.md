@@ -1,7 +1,7 @@
 # Lab 3 – For Good Measure: Basic Circuits
 
-**Group Members:** [Bailey DiOrio, Logen Dykes, Eva Collins]  
-**Date Submitted:** [February 16th, 2026]  
+**Group Members:** Bailey DiOrio, Logen Dykes, Eva Collins  
+**Date Submitted:** February 16th, 2026  
 
 ---
 
