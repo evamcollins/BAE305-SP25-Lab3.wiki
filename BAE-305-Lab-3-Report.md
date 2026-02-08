@@ -5,7 +5,7 @@
 
 ---
 
-# Introduction / Summary
+# Introduction
 
 The goal of this laboratory experiment was to analyze basic electrical circuits and experimentally verify Kirchhoff’s Voltage Law (KVL), Kirchhoff’s Current Law (KCL), Thevenin’s theorem, Norton’s theorem, and the conservation of power. The lab also provided practical experience in soldering and constructing functional series and parallel circuits.
 
