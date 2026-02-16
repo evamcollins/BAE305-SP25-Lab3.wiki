@@ -130,9 +130,9 @@ The measured voltage drops across the resistors closely matched calculated value
 | Resistor | Power Dissipated (mW) |
 |-----------|----------------------|
 | R1 | 10.5 |
-| R2 | .126 |
-| R3 | .278 |
-| R4 | .04 |
+| R2 | 0.126 |
+| R3 | 0.278 |
+| R4 | 0.04 |
 | R5 | 3.98 |
 
 **Total Power Dissipated:** 14.2 mW  
@@ -163,9 +163,9 @@ The total power dissipated by all resistors was approximately equal to the power
 
 | Variable | Measured | Calculated |
 |-----------|-----------|------------|
-| VTH (V) | -9.73 V | ______ |
-| IN (A) | -2.58 mA | ______ |
-| RTH / RN (Ω) | 230.4 kΩ | ______ |
+| VTH (V) | -9.73 V | 8.23 V |
+| IN (A) | -2.58 mA | 2.13 mA |
+| RTH / RN (Ω) | 230.4 kΩ | 3.87 kΩ |
 
 ---
 
@@ -178,7 +178,7 @@ R(TH) = V/I
 
 I(N) = V(TH)/R(TH)
 
-Calculated values for Thevenin voltage, Norton current, and equivalent resistance closely matched measured results within experimental tolerance, confirming the validity of Thevenin’s and Norton’s theorems.
+Calculated values for Thevenin voltage, Norton current matched relatively well with measured results within experimental tolerance, confirming the validity of Thevenin’s and Norton’s theorems. We see a large disparity regarding equivalent resistance, leading us to believe user error influenced our measured value.
 
 ---
 
