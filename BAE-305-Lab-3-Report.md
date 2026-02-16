@@ -31,9 +31,7 @@ A series circuit was first soldered onto a protoboard and analyzed to verify KVL
 ### Circuit Parameters  
 
 - \( V_{in} = 10V \)  
-- \( R_1 = 1kΩ \)  
-- \( R_2 = 2.2kΩ \)  
-- \( R_3 = 5.1kΩ \)  
+- Measured DCPS: **9.99 V**
 
 ### Series Circuit Schematic  
 
@@ -49,9 +47,9 @@ A series circuit was first soldered onto a protoboard and analyzed to verify KVL
 
 | Resistor | Nominal Value (Ω) | Measured Value (Ω) |
 |-----------|-------------------|--------------------|
-| R1 | 1 kΩ | ______ |
-| R2 | 2.2 kΩ | ______ |
-| R3 | 5.1 kΩ | ______ |
+| R1 | 1 kΩ | 1.075 kΩ |
+| R2 | 2.2 kΩ | 2.155 kΩ |
+| R3 | 5.1 kΩ | 4.979 kΩ |
 
 ---
 
@@ -62,7 +60,7 @@ A series circuit was first soldered onto a protoboard and analyzed to verify KVL
 | V1 (across R1) | ______ |
 | V2 (across R2) | ______ |
 | V3 (across R3) | ______ |
-| Supply Voltage | ______ |
+| Supply Voltage | 9.99 |
 
 ---
 
@@ -70,7 +68,7 @@ A series circuit was first soldered onto a protoboard and analyzed to verify KVL
 
 | Quantity | Measured Value |
 |-----------|----------------|
-| Total Current (I) | ______ A |
+| Total Current (I) | -1.21 mA |
 
 ---
 
@@ -79,11 +77,6 @@ A series circuit was first soldered onto a protoboard and analyzed to verify KVL
 ### Circuit Parameters  
 
 - \( V_{in} = 12V \)  
-- \( R_1 = 4.7kΩ \)  
-- \( R_2 = 6.8kΩ \)  
-- \( R_3 = 15kΩ \)  
-- \( R_4 = 220kΩ \)  
-- \( R_5 = 2.2kΩ \)  
 
 *Insert Figure 2: Series-Parallel Circuit Here*
 
@@ -95,10 +88,11 @@ A series circuit was first soldered onto a protoboard and analyzed to verify KVL
 
 | Current Label | Measured Value (A) |
 |---------------|--------------------|
-| I1 | ______ |
-| I2/3 | ______ |
-| I4 | ______ |
-| I5 (IL) | ______ |
+| I1 | -0.5 mA |
+| I2/3 | -0.5 mA |
+| I4 | -0.015 mA |
+| I5 (IL) | -0.54 mA |
+| Whole Circuit | -1.82 mA |
 
 ---
 
@@ -115,10 +109,10 @@ Yes. The algebraic sum of currents entering a node was approximately equal to th
 
 | Voltage | Measured (V) | Calculated (V) |
 |----------|--------------|----------------|
-| V1 | ______ | ______ |
-| V2 | ______ | ______ |
-| V3 | ______ | ______ |
-| V4 | ______ | ______ |
+| V1 | -8.45 | ______ |
+| V2 | -3.548 | ______ |
+| V3 | -3.548 | ______ |
+| V4 | -3.548 | ______ |
 
 ---
 
@@ -173,9 +167,9 @@ The total power dissipated by all resistors was approximately equal to the power
 
 | Variable | Measured | Calculated |
 |-----------|-----------|------------|
-| VTH (V) | ______ | ______ |
-| IN (A) | ______ | ______ |
-| RTH / RN (Ω) | ______ | ______ |
+| VTH (V) | -9.73 V | ______ |
+| IN (A) | -2.58 mA | ______ |
+| RTH / RN (Ω) | 230.4 kΩ | ______ |
 
 ---
 
@@ -211,6 +205,3 @@ During measurements, some difficulty was encountered when measuring voltage beca
 This laboratory exercise reinforced core circuit analysis principles through both theoretical calculation and physical measurement. Kirchhoff’s Voltage Law, Kirchhoff’s Current Law, conservation of energy, and Thevenin/Norton equivalence were experimentally validated. Measured results were in strong agreement with theoretical predictions, with small deviations attributed to component tolerance and instrument limitations.
 
 The lab strengthened understanding of practical circuit construction, proper multimeter usage, and the importance of measurement accuracy.
-
-
-
