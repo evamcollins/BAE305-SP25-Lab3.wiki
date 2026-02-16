@@ -57,9 +57,9 @@ A series circuit was first soldered onto a protoboard and analyzed to verify KVL
 
 | Voltage | Measured Value (V) |
 |----------|-------------------|
-| V1 (across R1) | ______ |
-| V2 (across R2) | ______ |
-| V3 (across R3) | ______ |
+| V1 (across R1) | 1.2 |
+| V2 (across R2) | 2.65 |
+| V3 (across R3) | 6.14 |
 | Supply Voltage | 9.99 |
 
 ---
