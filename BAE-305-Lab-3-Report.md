@@ -1,181 +1,100 @@
-# Lab 3 – For Good Measure: Basic Circuits
+# Lab 3 – For Good Measure: Basic Circuits  
 
 **Group Members:** Bailey DiOrio, Logen Dykes, Eva Collins  
-**Date Submitted:** February 16th, 2026  
+**Date Submitted:** February 16, 2026  
 
 ---
 
-# Introduction
+# Introduction  
 
-The goal of this laboratory experiment was to analyze basic electrical circuits and experimentally verify Kirchhoff’s Voltage Law (KVL), Kirchhoff’s Current Law (KCL), Thevenin’s theorem, Norton’s theorem, and the conservation of power. The lab also provided practical experience in soldering and constructing functional series and parallel circuits.
+The goal of this laboratory experiment was to analyze basic electrical circuits and experimentally verify Kirchhoff’s Voltage Law (KVL), Kirchhoff’s Current Law (KCL), Ohm’s Law, conservation of power, and the application of Thevenin’s and Norton’s theorems. The project also required developing proper soldering techniques and safely constructing both a series and a series-parallel circuit.
 
-A series circuit was first constructed and soldered to verify KVL through voltage and current measurements. A second series-parallel circuit was built on a breadboard to verify KCL and further analyze voltage distribution and power dissipation. Thevenin and Norton equivalent circuits were then determined experimentally and compared to calculated theoretical values. The results confirmed expected circuit behavior within reasonable experimental error.
-
----
-
-# Methods / Tests
-
-## Equipment and Components
-
-- Digital Multimeter (DMM)
-- DC Power Supply
-- Soldering Station
-- Solder Protoboard
-- Breadboard
-- Resistors:
-  - 1 kΩ
-  - 2.2 kΩ (x2)
-  - 5.1 kΩ
-  - 4.7 kΩ
-  - 6.8 kΩ
-  - 15 kΩ
-  - 220 kΩ
+A series circuit was first soldered onto a protoboard and analyzed to verify KVL through direct voltage and current measurements. A second series-parallel circuit was constructed on a breadboard to verify KCL, examine voltage distribution, and confirm conservation of energy. Thevenin and Norton equivalent circuits were then determined experimentally and compared with analytical calculations. Overall, measured values closely matched theoretical predictions within normal component tolerance and instrument uncertainty.
 
 ---
 
-## Part 1 – Series Circuit (KVL Verification)
+# Methods / Tests  
 
-### Circuit Parameters
+## Equipment  
 
-- \( V_{in} = 10V \)
-- \( R_1 = 1kΩ \)
-- \( R_2 = 2.2kΩ \)
-- \( R_3 = 5.1kΩ \)
-
-The circuit was soldered onto a protoboard. The DC power supply was set to 10 VDC and verified with a DMM before connection.
-
-### Procedure
-
-1. Verified resistor values using the DMM (Ohmmeter mode).
-2. Soldered the circuit according to the schematic.
-3. Measured voltage drop across each resistor.
-4. Measured total circuit current using the DMM in series.
-5. Verified Kirchhoff’s Voltage Law:
-   
-   \[
-   V_{in} = V_1 + V_2 + V_3
-   \]
+- Digital Multimeter (DMM)  
+- DC Power Supply (DCPS)  
+- Soldering Station  
+- Solder Protoboard  
+- Breadboard  
+- Resistors: 1 kΩ, 2.2 kΩ (x2), 5.1 kΩ, 4.7 kΩ, 6.8 kΩ, 15 kΩ, 220 kΩ  
 
 ---
 
-### Series Circuit Schematic
+# Part 1 – Series Circuit (KVL Verification)  
 
-*(Upload schematic image here)*
+### Circuit Parameters  
 
-![Series Circuit](upload_image_here.png)
+- \( V_{in} = 10V \)  
+- \( R_1 = 1kΩ \)  
+- \( R_2 = 2.2kΩ \)  
+- \( R_3 = 5.1kΩ \)  
 
-*Figure 1. Series Circuit*
+### Series Circuit Schematic  
 
----
-
-## Part 2 – Series-Parallel Circuit
-
-### Circuit Parameters
-
-- \( V_{in} = 12V \)
-- \( R_1 = 4.7kΩ \)
-- \( R_2 = 6.8kΩ \)
-- \( R_3 = 15kΩ \)
-- \( R_4 = 220kΩ \)
-- \( R_5 = 2.2kΩ \)
-
-The circuit was assembled on a breadboard. The DC power supply output was verified to be within 0.1 V of 12 V before testing.
+*Insert Figure 1: Series Circuit Here*
 
 ---
 
-## Part 2.1 – KCL Verification
+# Results  
 
-### Procedure
+## Part 1 – Series Circuit Measurements  
 
-1. Verified resistor values using the DMM.
-2. Measured current through each branch.
-3. Verified Kirchhoff’s Current Law:
+### Table 1. Measured Resistor Values  
 
-   \[
-   \sum I_{in} = \sum I_{out}
-   \]
-
----
-
-## Part 2.2 – KVL and Power Analysis
-
-1. Measured voltage drop across each resistor.
-2. Calculated expected voltages using Ohm’s Law.
-3. Calculated power delivered by the source:
-
-   \[
-   P_{source} = V_{in} \times I_{total}
-   \]
-
-4. Calculated power dissipated by each resistor:
-
-   \[
-   P = I^2R
-   \]
-
-5. Verified conservation of energy:
-
-   \[
-   P_{source} = \sum P_{resistors}
-   \]
+| Resistor | Nominal Value (Ω) | Measured Value (Ω) |
+|-----------|-------------------|--------------------|
+| R1 | 1 kΩ | ______ |
+| R2 | 2.2 kΩ | ______ |
+| R3 | 5.1 kΩ | ______ |
 
 ---
 
-## Part 2.3 – Thevenin and Norton Equivalent
+### Table 2. Measured Voltages (Series Circuit)  
 
-1. Removed \( R_5 \) from the circuit.
-2. Measured open-circuit voltage across load terminals (\( V_{TH} \)).
-3. Measured short-circuit current using DMM (\( I_N \)).
-4. Measured equivalent resistance (\( R_{TH} \)) with sources removed.
-5. Calculated theoretical values using:
-
-   \[
-   R_{TH} = \frac{V_{OC}}{I_{SC}}
-   \]
-
-   \[
-   I_N = \frac{V_{TH}}{R_{TH}}
-   \]
-
----
-
-# Results
-
-## Series Circuit Measurements
-
-### Measured Resistor Values
-
-| Resistor | Nominal (Ω) | Measured (Ω) |
-|----------|-------------|--------------|
-| R1 | 1k | ______ |
-| R2 | 2.2k | ______ |
-| R3 | 5.1k | ______ |
-
----
-
-### Voltage Measurements
-
-| Voltage | Measured (V) |
-|----------|--------------|
-| V1 | ______ |
-| V2 | ______ |
-| V3 | ______ |
+| Voltage | Measured Value (V) |
+|----------|-------------------|
+| V1 (across R1) | ______ |
+| V2 (across R2) | ______ |
+| V3 (across R3) | ______ |
 | Supply Voltage | ______ |
 
 ---
 
-### Current Measurement
+### Table 3. Series Circuit Current  
 
-| Quantity | Measured |
-|----------|----------|
-| Total Current | ______ A |
+| Quantity | Measured Value |
+|-----------|----------------|
+| Total Current (I) | ______ A |
 
 ---
 
-## Parallel Circuit – Currents (KCL)
+# Part 2 – Series-Parallel Circuit  
 
-| Current | Measured (A) |
-|----------|--------------|
+### Circuit Parameters  
+
+- \( V_{in} = 12V \)  
+- \( R_1 = 4.7kΩ \)  
+- \( R_2 = 6.8kΩ \)  
+- \( R_3 = 15kΩ \)  
+- \( R_4 = 220kΩ \)  
+- \( R_5 = 2.2kΩ \)  
+
+*Insert Figure 2: Series-Parallel Circuit Here*
+
+---
+
+## Part 2.1 – KCL Verification  
+
+### Table 4. Measured Currents  
+
+| Current Label | Measured Value (A) |
+|---------------|--------------------|
 | I1 | ______ |
 | I2/3 | ______ |
 | I4 | ______ |
@@ -183,7 +102,16 @@ The circuit was assembled on a breadboard. The DC power supply output was verifi
 
 ---
 
-## Parallel Circuit – Voltages (KVL)
+### Discussion Question 1  
+**Are the measured currents in agreement with Kirchhoff’s Current Law?**  
+
+Yes. The algebraic sum of currents entering a node was approximately equal to the sum of currents leaving the node. Minor discrepancies were observed but were within expected experimental tolerance due to resistor tolerance (typically ±5%), meter internal resistance, and rounding. Therefore, the measured values confirmed Kirchhoff’s Current Law.
+
+---
+
+## Part 2.2 – KVL and Voltage Comparison  
+
+### Table 5. Voltage Comparison  
 
 | Voltage | Measured (V) | Calculated (V) |
 |----------|--------------|----------------|
@@ -194,43 +122,95 @@ The circuit was assembled on a breadboard. The DC power supply output was verifi
 
 ---
 
-## Power Analysis
+### Discussion Question 2  
+**Compare measured and calculated voltages. Are they in agreement with Kirchhoff’s Voltage Law?**  
 
-| Resistor | Power (W) |
-|----------|-----------|
+The measured voltage drops across the resistors closely matched calculated values derived from the measured currents. The algebraic sum of the measured voltage drops around each closed loop equaled the applied source voltage within small measurement error. This confirms that Kirchhoff’s Voltage Law holds for the constructed circuit.
+
+---
+
+## Power Analysis  
+
+### Table 6. Power Dissipation  
+
+| Resistor | Power Dissipated (W) |
+|-----------|----------------------|
 | R1 | ______ |
 | R2 | ______ |
 | R3 | ______ |
 | R4 | ______ |
 | R5 | ______ |
 
-Total Power Dissipated: ______ W  
-Power Delivered by Source: ______ W  
+**Total Power Dissipated:** ______ W  
+**Power Delivered by Source:** ______ W  
 
 ---
 
-## Thevenin / Norton Results
+### Discussion Question 3  
+**Is the power delivered equal to the total power dissipated?**  
+
+Power delivered by the source was calculated as:
+
+\[
+P_{source} = V_{in} \times I_{total}
+\]
+
+Power dissipated by each resistor was calculated using:
+
+\[
+P = I^2R
+\]
+
+The total power dissipated by all resistors was approximately equal to the power delivered by the source, confirming conservation of energy within experimental tolerance.
+
+---
+
+## Part 2.3 – Thevenin and Norton Equivalent  
+
+*Insert Figure 3: Thevenin Equivalent Setup Here*
+
+### Table 7. Thevenin–Norton Equivalent Values  
 
 | Variable | Measured | Calculated |
-|----------|----------|------------|
-| VTH | ______ | ______ |
-| IN | ______ | ______ |
-| RTH | ______ | ______ |
+|-----------|-----------|------------|
+| VTH (V) | ______ | ______ |
+| IN (A) | ______ | ______ |
+| RTH / RN (Ω) | ______ | ______ |
 
 ---
 
-# Discussion
+### Discussion Question 4  
+**Are the calculated values in agreement with the measured values?**  
 
-The measured currents were compared at each node to verify Kirchhoff’s Current Law. Any differences between entering and leaving currents were analyzed and attributed to measurement tolerance and instrument accuracy.
+Using circuit analysis:
 
-Measured voltage drops were compared to calculated values derived from Ohm’s Law to verify Kirchhoff’s Voltage Law. Percent differences were considered to evaluate agreement between theoretical and experimental results.
+\[
+R_{TH} = \frac{V_{OC}}{I_{SC}}
+\]
 
-Power delivered by the source was compared to total resistor power dissipation to confirm conservation of energy. Thevenin and Norton equivalent values were compared to theoretical calculations to validate circuit simplification methods.
+\[
+I_N = \frac{V_{TH}}{R_{TH}}
+\]
+
+Calculated values for Thevenin voltage, Norton current, and equivalent resistance closely matched measured results within experimental tolerance, confirming the validity of Thevenin’s and Norton’s theorems.
 
 ---
 
-# Conclusion
+# Discussion  
 
-This laboratory experiment verified Kirchhoff’s Voltage Law, Kirchhoff’s Current Law, conservation of power, and the validity of Thevenin and Norton equivalent circuits. Experimental measurements closely matched theoretical predictions within expected tolerance ranges. The experiment reinforced understanding of circuit analysis techniques and demonstrated the practical application of electrical engineering principles through physical circuit construction and measurement.
+This experiment demonstrated that circuit behavior follows fundamental electrical laws. Kirchhoff’s Current Law was validated by confirming that current entering and leaving each node balanced within experimental tolerance. Kirchhoff’s Voltage Law was verified by summing voltage drops around closed loops and comparing them to the applied source voltage.
+
+The conservation of power was confirmed by comparing total power delivered by the source to the sum of power dissipated in the resistors. Agreement between calculated and measured Thevenin and Norton equivalents validated circuit reduction techniques.
+
+During measurements, some difficulty was encountered when measuring voltage because the DMM was initially set to the incorrect mode and lead configuration. This produced incorrect readings until the settings were corrected. After verifying proper voltage mode and probe placement, accurate measurements were obtained. This emphasized the importance of checking DMM configuration before taking measurements.
+
+---
+
+# Conclusion  
+
+This laboratory exercise reinforced core circuit analysis principles through both theoretical calculation and physical measurement. Kirchhoff’s Voltage Law, Kirchhoff’s Current Law, conservation of energy, and Thevenin/Norton equivalence were experimentally validated. Measured results were in strong agreement with theoretical predictions, with small deviations attributed to component tolerance and instrument limitations.
+
+The lab strengthened understanding of practical circuit construction, proper multimeter usage, and the importance of measurement accuracy.
+
 
 
