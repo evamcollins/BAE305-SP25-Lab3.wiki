@@ -109,10 +109,10 @@ Yes. The algebraic sum of currents entering a node was approximately equal to th
 
 | Voltage | Measured (V) | Calculated (V) |
 |----------|--------------|----------------|
-| V1 | -8.45 | ______ |
-| V2 | -3.548 | ______ |
-| V3 | -3.548 | ______ |
-| V4 | -3.548 | ______ |
+| V1 | -8.45 | 7.04 |
+| V2 | -3.548 | 2.96 |
+| V3 | -3.548 | 2.96 |
+| V4 | -3.548 | 2.96 |
 
 ---
 
@@ -127,16 +127,16 @@ The measured voltage drops across the resistors closely matched calculated value
 
 ### Table 6. Power Dissipation  
 
-| Resistor | Power Dissipated (W) |
+| Resistor | Power Dissipated (mW) |
 |-----------|----------------------|
-| R1 | ______ |
-| R2 | ______ |
-| R3 | ______ |
-| R4 | ______ |
-| R5 | ______ |
+| R1 | 10.5 |
+| R2 | .126 |
+| R3 | .278 |
+| R4 | .04 |
+| R5 | 3.98 |
 
-**Total Power Dissipated:** ______ W  
-**Power Delivered by Source:** ______ W  
+**Total Power Dissipated:** 14.2 mW  
+**Power Delivered by Source:** 14.7 mW  
 
 ---
 
