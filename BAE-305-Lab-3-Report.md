@@ -30,7 +30,7 @@ A series circuit was first soldered onto a protoboard and analyzed to verify KVL
 
 ### Circuit Parameters  
 
-- \( V_{in} = 10V \)  
+-  V = 10V   
 - Measured DCPS: **9.99 V**
 
 ### Series Circuit Schematic  
@@ -76,7 +76,7 @@ A series circuit was first soldered onto a protoboard and analyzed to verify KVL
 
 ### Circuit Parameters  
 
-- \( V_{in} = 12V \)  
+-  V = 12V   
 
 *Insert Figure 2: Series-Parallel Circuit Here*
 
@@ -145,15 +145,11 @@ The measured voltage drops across the resistors closely matched calculated value
 
 Power delivered by the source was calculated as:
 
-\[
-P_{source} = V_{in} \times I_{total}
-\]
+P = V I
 
 Power dissipated by each resistor was calculated using:
 
-\[
 P = I^2R
-\]
 
 The total power dissipated by all resistors was approximately equal to the power delivered by the source, confirming conservation of energy within experimental tolerance.
 
@@ -178,13 +174,9 @@ The total power dissipated by all resistors was approximately equal to the power
 
 Using circuit analysis:
 
-\[
-R_{TH} = \frac{V_{OC}}{I_{SC}}
-\]
+R(TH) = V/I
 
-\[
-I_N = \frac{V_{TH}}{R_{TH}}
-\]
+I(N) = V(TH)/R(TH)
 
 Calculated values for Thevenin voltage, Norton current, and equivalent resistance closely matched measured results within experimental tolerance, confirming the validity of Thevenin’s and Norton’s theorems.
 
