@@ -9,7 +9,7 @@
 
 The goal of this laboratory experiment was to analyze basic electrical circuits and experimentally verify Kirchhoff’s Voltage Law (KVL), Kirchhoff’s Current Law (KCL), Ohm’s Law, conservation of power, and the application of Thevenin’s and Norton’s theorems. The project also required developing proper soldering techniques and safely constructing both a series and a series-parallel circuit.
 
-A series circuit was first soldered onto a protoboard and analyzed to verify KVL through direct voltage and current measurements. A second series-parallel circuit was constructed on a breadboard to verify KCL, examine voltage distribution, and confirm conservation of energy. Thevenin and Norton equivalent circuits were then determined experimentally and compared with analytical calculations. Overall, measured values closely matched theoretical predictions within normal component tolerance and instrument uncertainty.
+A series circuit was first soldered onto a protoboard and analyzed to verify KVL through direct voltage and current measurements. A second parallel circuit was constructed on a breadboard to verify KCL, examine voltage distribution, and confirm conservation of energy. Thevenin and Norton equivalent circuits were then determined experimentally and compared with analytical calculations. Overall, measured values closely matched theoretical predictions within normal component tolerance and instrument uncertainty.
 
 ---
 
