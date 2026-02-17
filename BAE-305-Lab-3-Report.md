@@ -89,10 +89,10 @@ We removed R5 to determine Thevenin parameters. We first measured the open circu
 | R3 | 5.1 kΩ | 4.979 kΩ |
 | RTotal | 8.3 kΩ | 8.23 kΩ |
 
-<img width="236" height="290" alt="lab 2 5 1kohm" src="https://github.com/user-attachments/assets/a8f5e04c-6865-4ebb-9c18-aa8b4e3bc3b0" />
-<img width="236" height="290" alt="Lab 2 2 2kohm (2)" src="https://github.com/user-attachments/assets/58157928-f846-4036-8edb-a543a43c6987" />
-<img width="236" height="290" alt="Lab 2 1kohm" src="https://github.com/user-attachments/assets/deb2f513-c724-4510-8934-18df33211a52" />
-<img width="236" height="290" alt="lab 2 solder voltage" src="https://github.com/user-attachments/assets/31cdfce5-1f73-49a4-ad7c-60631af18bd4" />
+<img width="200" height="275" alt="lab 2 5 1kohm" src="https://github.com/user-attachments/assets/a8f5e04c-6865-4ebb-9c18-aa8b4e3bc3b0" />
+<img width="200" height="275" alt="Lab 2 2 2kohm (2)" src="https://github.com/user-attachments/assets/58157928-f846-4036-8edb-a543a43c6987" />
+<img width="200" height="275" alt="Lab 2 1kohm" src="https://github.com/user-attachments/assets/deb2f513-c724-4510-8934-18df33211a52" />
+<img width="200" height="275" alt="lab 2 solder voltage" src="https://github.com/user-attachments/assets/31cdfce5-1f73-49a4-ad7c-60631af18bd4" />
 
 _Figures 5-8: Measured resistor values Part 1_
 
